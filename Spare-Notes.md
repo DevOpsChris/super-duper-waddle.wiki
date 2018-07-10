@@ -13,4 +13,5 @@ https://www.google.com/search?q=google+machine+learning+crash+course&ie=utf-8&oe
 
 Hands on Machine Learning scikit and tensorflow - OReilly Book
 
-https://github.com/tensorflow/workshops <<--- Google Tensorflow Github notebooks
+https://github.com/tensorflow/workshops 
+https://github.com/tensorflow/models/tree/master/samples/core/tutorials/keras <<--- Google Tensorflow Github notebooks
