@@ -26,7 +26,8 @@
       jumped to see the solution.  My initial concept was WAY OFF BASE
 
 - FYI: As opposed to Andrew Ng's class, they run through concepts and give some
-  assumption that you know what the function and classes do.  Then run fast.
+  assumption that you know what the function and classes do because you'v e used
+  them in your professional/research/class life.  Then run fast.
 - The AM session was halfway done before lunch.  Not because of questions, more
   because the explanation and the walkthroughs are verbally lengthy.  It's
   2:19pm and we're in part 7 of 12 the AM sessions.
