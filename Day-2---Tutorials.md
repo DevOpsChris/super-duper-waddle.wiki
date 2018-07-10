@@ -1,6 +1,6 @@
-# scikit machine learning
+### scikit machine learning
 
-- intro
+- intro slidedeck is here for the initial presentation http://ogrisel.github.io/decks/2017_intro_sklearn/#18
 - walking through what machine learning will be in the morning / more scikit stuff later
 - basics of what ml is
   - using house price as an example.
@@ -8,3 +8,29 @@
 - using python
   - small to medium sized projects - python and pandas is good
   - large to huge - hive/redshift and other stuff to store and analyze is good to use.
+
+#### scikit learn package
+- what is it
+  - python/numpy/scipy/cython
+  - simple __fit / predict / transform__ api
+  - model assessment, selection, ensembles
+
+
+- best place to find information http://scikit-learn.org/stable/
+  - they document first and everything
+  - front page classifies everythong on the home page immediately.
+
+- this class is geared to those in the ML and datascience field, not programmers
+    - just ran into a 04. Training exercise at the bottom, and i was asked
+      to redo the wrong labels.  No friggin clue with limited time.  So i just
+      jumped to see the solution.  My initial concept was WAY OFF BASE
+
+-----------------------------------------------------------------------------
+
+intro slide deck stopped at 'Scaling Predictive Modeling'
+
+-----------------------------------------------------------------------------
+
+#### Intro to Machine learning
+
+first notebook https://github.com/amueller/scipy-2018-sklearn/blob/master/notebooks/01.Introduction_to_Machine_Learning.ipynb
