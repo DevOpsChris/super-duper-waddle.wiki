@@ -28,6 +28,13 @@
 - FYI: As opposed to Andrew Ng's class, they run through concepts and give some
   assumption that you know what the function and classes do because you'v e used
   them in your professional/research/class life.  Then run fast.
+  - Andrew Ng
+      - helps you understand what models work best for certain situations. He sticks
+        with a core few and explains their rough best reasons to work with them.
+      - they just show models and move on.  Best if you're already in the datascience
+        field already because you have the core ideas already.
+- They do explain what the main concepts are, but don't go into depth, except for
+  what they write in the notebook literature.
 - Not meant to learn what ML is if you're not a data scientist in your main life.
   Your head will spin with the math and the models because they build FAST upon
   each other.  Easier to follow through the solutions of the exercises
