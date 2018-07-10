@@ -33,6 +33,8 @@
         with a core few and explains their rough best reasons to work with them.
       - they just show models and move on.  Best if you're already in the datascience
         field already because you have the core ideas already.
+      - In the case for under and over fitting testing, they make one use case.  Andrew Ng
+        tells you what to look for in several situations and what models to use in those.
 - They do explain what the main concepts are, but don't go into depth, except for
   what they write in the notebook literature.
 - Not meant to learn what ML is if you're not a data scientist in your main life.
@@ -44,6 +46,8 @@
   2:19pm and we're in part 7 of 12 the AM sessions.
 - The PM sessions have 11 sessions total.  Not much left, it seems like the last
   part of the AM sessions and all of the PM sessions.  TBD how much i'll be right.
+
+
 
 -----------------------------------------------------------------------------
 
