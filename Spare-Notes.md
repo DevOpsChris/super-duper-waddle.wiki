@@ -6,3 +6,11 @@ Roles moved:
 - Image reader(professional hired by college) -> coder
 - ARCGIS -> Coder
 - Genome Understander(college) -> Coder
+
+---
+Machine Learning Crash Course (14 hours)
+https://www.google.com/search?q=google+machine+learning+crash+course&ie=utf-8&oe=utf-8&client=firefox-b-1
+
+Hands on Machine Learning scikit and tensorflow - OReilly Book
+
+https://github.com/tensorflow/workshops <<--- Google Tensorflow Github notebooks
