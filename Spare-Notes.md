@@ -8,10 +8,8 @@ Roles moved:
 - Genome Understander(college) -> Coder
 
 ---
-Machine Learning Crash Course (14 hours)
+- Machine Learning Crash Course (14 hours)
 https://www.google.com/search?q=google+machine+learning+crash+course&ie=utf-8&oe=utf-8&client=firefox-b-1
-
-Hands on Machine Learning scikit and tensorflow - OReilly Book
-
-https://github.com/tensorflow/workshops 
-https://github.com/tensorflow/models/tree/master/samples/core/tutorials/keras <<--- Google Tensorflow Github notebooks
+- Hands on Machine Learning scikit and tensorflow - OReilly Book
+- https://github.com/tensorflow/workshops 
+- https://github.com/tensorflow/models/tree/master/samples/core/tutorials/keras <<--- Google Tensorflow Github notebooks
