@@ -28,6 +28,10 @@
 - FYI: As opposed to Andrew Ng's class, they run through concepts and give some
   assumption that you know what the function and classes do because you'v e used
   them in your professional/research/class life.  Then run fast.
+- Not meant to learn what ML is if you're not a data scientist in your main life.
+  Your head will spin with the math and the models because they build FAST upon
+  each other.  Easier to follow through the solutions of the exercises
+  and take notes of their explanations.
 - The AM session was halfway done before lunch.  Not because of questions, more
   because the explanation and the walkthroughs are verbally lengthy.  It's
   2:19pm and we're in part 7 of 12 the AM sessions.
