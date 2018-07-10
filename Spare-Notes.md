@@ -3,6 +3,6 @@ understand how to code better.  Seems like it's hard for a software dev to break
 data science arena, unless they're data science junkies by hobby already.
 
 Roles moved:
-Image reader(professional hired by college) -> coder
-ARCGIS -> Coder
-Genome Understander(college) -> Coder
+- Image reader(professional hired by college) -> coder
+- ARCGIS -> Coder
+- Genome Understander(college) -> Coder
