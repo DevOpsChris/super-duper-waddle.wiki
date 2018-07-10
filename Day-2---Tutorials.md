@@ -25,6 +25,14 @@
       to redo the wrong labels.  No friggin clue with limited time.  So i just
       jumped to see the solution.  My initial concept was WAY OFF BASE
 
+- FYI: As opposed to Andrew Ng's class, they run through concepts and give some
+  assumption that you know what the function and classes do.  Then run fast.
+- The AM session was halfway done before lunch.  Not because of questions, more
+  because the explanation and the walkthroughs are verbally lengthy.  It's
+  2:19pm and we're in part 7 of 12 the AM sessions.
+- The PM sessions have 11 sessions total.  Not much left, it seems like the last
+  part of the AM sessions and all of the PM sessions.  TBD how much i'll be right.
+
 -----------------------------------------------------------------------------
 
 intro slide deck stopped at 'Scaling Predictive Modeling'
