@@ -72,9 +72,9 @@ https://github.com/ray-project/ray
 Thing          | Explanation
 ---------------|-------------
 rating         | relevant, understand it, not sure how it'd fit easily in our environment(cgd)
-missed lecture?| nothing
+missed lecture?| nothing of interest.
 
-- framework for distributed python and libraries targeting AI workloads. High peformance execution engine
+- framework for distributed python and libraries targeting AI workloads. High performance execution engine
 - similar to dask, pyspark, celery
 - compatible with tensorflow and pytorch
 - Example applications: controlling robot in real time. Streaming datasets
@@ -84,7 +84,58 @@ missed lecture?| nothing
 - Ray underlined  serilization of data in Apache Arrow for performance
     - Arrow enables high performance serilization
     - Heck yes. Arrow :)
- 
+
+## Beyond Scraping: How to Use Machine Learning When You're not Sure Where to Start
+
+Lesson learned, ml is thinking statistically vs algorithmically
+
+Thing          | Explanation
+---------------|-------------
+rating         | easy.  a story of her journey to do machine learning for the 1st time(cgd)
+missed lecture?| nothing of interest.
+
+- extracting date of any page is hard
+    - get people to do it
+        - mechanical turk etc not scalable or quality
+    - get programmer to do it
+        - patterns can be more difficult than a human can understand
+    - get ML to do it.
+        - ml can see patterns that are more complex than humans
+        - but it's a PITA
+- she never did ml before
+- how to think of this as a human
+    - where and how do we see dates?
+    - cues, like linguistics cues, rendering/presentation, close to top title,
+      by author, markup cues, not read my humans like HTML tags
+- because of this you can typically guess the publication date
+- hardest part of ml is setting up the problem so ml can answer
+1. train the model
+    1. get data - sure it's not the wrong data.
+    2. more data, more problems
+        1. utf-8/charsets
+        2. people mislabel variables
+        3. people enter into stuff b/c they don't care, messy
+    4. feature selection
+        1. look at hueristics b/c they'll help you find what's best to use as a feature
+        2. in this set, the features are date author, etc
+    3. training the model
+        1. NLTK + Naive Baynes, could have used scikit-learn. used the tuorial
+            1. it was a dumpster fire.
+        2. still got it trained
+    3. trained model, put it into production
+    4. continue with fine-tuning
+        1. did better preprocessing
+        2. did better postprocessing
+        3. hack somethings together
+            1. found blog urls had dates, if date in url, then used that instead of
+               parsing dom
+1. Results!!
+    1. 88% precision over 500,000 articles
+2. Found it wasn't good in production, better for research.
+3. lessons learned
+    1. go trhough whole process w/ small amounts of data
+    2.  spreadsheet, give examples
+4. use tools or write them to debug the data pipeline
 
 
 
