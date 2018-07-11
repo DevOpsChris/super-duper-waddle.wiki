@@ -63,9 +63,23 @@ lecture missed | nothing
     - TPOT
     - H20.ai AutoML
 - ran out of time.
+- Future: AutoML will handle most data cleaning, scale to even larger datasets
 
+## Ray: A distributed System for Parallel Python and AI Applications
 
+Thing          | Explanation
+---------------|-------------
+rating         | blah
+missed lecture?| nothing
 
+- framework for distributed python and libraries targeting AI workloads. High peformance execution engine
+- similar to dask, pyspark, celery
+- compatible with tensorflow and pytorch
+- Example applications: controlling robot in real time. Streaming datasets
+- Requirements: millions of tasks per second
+- a need for a general purpose ai/ml platform, because while facebook ai and google ai is out
+  there, it's not the right api for many problems.  The problems then have to be molded to those platforms or a new ai platform has to be built.
+- 
 
 
 
