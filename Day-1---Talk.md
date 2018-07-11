@@ -67,9 +67,11 @@ lecture missed | nothing
 
 ## Ray: A distributed System for Parallel Python and AI Applications
 
+https://github.com/ray-project/ray
+
 Thing          | Explanation
 ---------------|-------------
-rating         | blah
+rating         | relevant, understand it, not sure how it'd fit easily in our environment(cgd)
 missed lecture?| nothing
 
 - framework for distributed python and libraries targeting AI workloads. High peformance execution engine
@@ -79,7 +81,10 @@ missed lecture?| nothing
 - Requirements: millions of tasks per second
 - a need for a general purpose ai/ml platform, because while facebook ai and google ai is out
   there, it's not the right api for many problems.  The problems then have to be molded to those platforms or a new ai platform has to be built.
-- 
+- Ray underlined  serization of data in Apache Arrow for performance
+    - Arrow enbales high performance serization
+    - Heck yes. Arrow :)
+ 
 
 
 
