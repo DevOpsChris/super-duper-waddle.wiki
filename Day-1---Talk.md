@@ -16,3 +16,97 @@ lecture missed | cython compiling lecture (youtube link later)
 - implementing it is via **pytorch sg(l)d package(s)**
 - code, links, blog posts, and more in the readme.md
     - https://github.com/henripal/sgld
+
+## Automated ML (AutoML)
+
+Thing          | Explanation
+---------------|-------------
+rating         | very relatable and on my ground level(cgd)
+lecture missed | nothing
+
+- aims to automate the process to generate models for the ml process.
+- Automated Machine Learning provides methods and processes to make Machine Learning
+  available for non-Machine Learning experts, to improve efficiency of Machine Learning and to accelerate research on Machine Learning.
+- for non datasciency software devs, neat!!!
+- still requires lots of manual programming this is what it helps try to solve.
+- manual process: cleaning raw data -> feature construction/selection -> preprocessing -> param optimization and model validation. Retrain full flow manually.
+- grunt work tries to beat it
+    - feature selection, feature function and construction
+    - then what model selection and why
+    - and then you found out you screwed up the model! and try agin.
+- this software automates it. Wheee!!
+- why automl?
+    - why was it built?
+    - default parameters are almost always bad
+    - there is no best ml alg for most problems
+- so big time saver b/c it can handle some of the process for you including data
+  cleaning
+- it's built as a productivity tool. like what scikit-learn was when it came out.
+- early days
+    - only focused on paramter tuning and maybe limited model selection
+        - grid and random search (no longer called automl anymore)
+- days now
+    - expanded to the whole of ml processes
+- larger search spaces require smaerter organization
+    - meta-Learning
+    - bayesian optimization
+    - genetic programming
+- what automl tools look like
+    - live demo.....
+    - is being done in jupyter notebook
+    - love the fact sklearn has datamodels already
+    - showed really quick it trying a few models on a problem, and it came back
+      with a solid prediction with the modelname (verify w/ video afterwards)
+- available automl tools(open source)
+    - autosklearn
+    - auto-weka
+    - TPOT
+    - H20.ai AutoML
+- ran out of time.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
