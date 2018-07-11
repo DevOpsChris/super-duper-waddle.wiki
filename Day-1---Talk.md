@@ -81,8 +81,8 @@ missed lecture?| nothing
 - Requirements: millions of tasks per second
 - a need for a general purpose ai/ml platform, because while facebook ai and google ai is out
   there, it's not the right api for many problems.  The problems then have to be molded to those platforms or a new ai platform has to be built.
-- Ray underlined  serization of data in Apache Arrow for performance
-    - Arrow enbales high performance serization
+- Ray underlined  serilization of data in Apache Arrow for performance
+    - Arrow enables high performance serilization
     - Heck yes. Arrow :)
  
 
