@@ -1,6 +1,9 @@
 ## Physics: A Gateway to Bayesian Deep Learning
 
-rating: over my head(cgd)
+Thing          | Explanation
+---------------|-------------
+rating         |  over my head(cgd)
+lecture missed | cython compiling lecture (youtube link later)
 
 - no idea why deep learning works so well
 - generalization in dl is not understood
