@@ -138,11 +138,38 @@ missed lecture?| nothing of interest.
 4. use tools or write them to debug the data pipeline
 
 
+## Apache Arrow: A Cross-language Development Platform for In-memory Data
 
+Homepage: https://arrow.apache.org/
 
+The builder for arrow https://ursalabs.org/tech
 
+Thing          | Explanation
+---------------|-------------
+rating         | easy.  A discussion of this technology w/o math and advanced concepts
+missed lecture?| nothing of interest.
 
-
+- open standards?
+    - awesome
+    - simpler/reduce eco system/interoperability/reuse libraries
+- std-izing on in-mem data
+    - reuse storage and io
+- data frames tend to be lanaguage specific and non human readable, ie: numpy
+  data frames
+- this will be in **Columnar tables**
+    - analytic query memory access
+    - makes for easy query calls.
+- this is language independent
+- an analytic db architecture.
+    - front end api
+        - not important to keep, good for that solution, but how to get at that data
+          without going here.
+    - computation engine
+    - in memory storage
+        - only specific to that engine
+    - io and serialization
+- used by Ray ML framework; Ray ML built the structure for Arrow.
+-
 
 
 
