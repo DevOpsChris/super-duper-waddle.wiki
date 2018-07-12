@@ -1,6 +1,94 @@
-## Something title
+## Keynote
+
+The Carpentries / software carpentry / [data carpentry](https://datacarpentry.org/)
 
 Thing          | Explanation
 ---------------|-------------
-rating         | over my head(cgd)
-lecture missed | cython compiling lecture (youtube link later)
+rating         | easy.
+lecture missed | n/a
+
+The theme of both days talkes concern themselves about how to treat
+developers and the software development process in the scientific community.
+
+We've seemed to solve this process in the corporate community with agile,
+and strictly sticking with agile as best as possible.
+
+It seems the open source community is strapped to time to get useful
+libraries out and can't focus on good coding practices and software
+releases.
+
+Is this something we can make a talk at the scipy 2019 conf?  If we do
+go?  Magnum API is slowly becoming research focused from being mostly a
+software dev / dev ops shop that built special packages.  Something to
+potentially consider.
+
+Actually maybe not.  Day 2 Keynote is doing a solution to it, it looks
+phenomenal as a great start.
+
+Seems like an interesting way to start diving into data science from
+software development.  This approach "sounds" like it's a good start.  It's
+based to the bio/medical/geo/astronomy research fields.  Not as useful for
+our field of focus, but it's a way to see how to help others learn inn
+other fields, like SecOps.
+
+## UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction
+
+
+Thing          | Explanation
+---------------|-------------
+rating         | over my head in 3 minutes.  Attempting to follow along.
+lecture missed | n/a
+website        | https://github.com/lmcinnes/umap
+
+- guy is a pure mathematician (Doctorate) and breaking into the development
+space.
+- this software is a POC, so nothing in production or streamlined.
+- What is Dimension Reduction?
+    - find the latent features in your data
+    - take something that's high dimension to reduce it down
+    - Neighbor graphs
+- umap builds mathematical theory to justify graph base approach
+
+- (opinion) rapidly becomes irrelevant to our work with the given examples.
+  thought this would help with so many unique samples of a feature.
+  something we have problems with in our datasets with dlp.
+
+  **This is HIGH mathematics.**
+
+- Does talk about nearest neighbors ALOT.  It may somehow have some sort of relevancy with the data.  But how?
+
+- numba helps, and makes things CLEANER
+    - t-SNE vs UMAP
+        - UMAP wins everytime.
+- this is good as a place in the pipeline to reduce the number of unique
+  items in a feature
+- combine spaces with different metrics
+-
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
+
+nothing
