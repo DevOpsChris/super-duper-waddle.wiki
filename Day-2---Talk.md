@@ -1,3 +1,18 @@
+<!-- TOC START min:1 max:3 link:true update:true -->
+  - [Keynote](#keynote)
+  - [UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction](#umap-uniform-manifold-approximation-and-projection-for-dimension-reduction)
+  - [Detecting Anomalies Using Statistical Distances](#detecting-anomalies-using-statistical-distances)
+  - [EarthSim: Flexible Environmental Simulation Workflows Entirely Within Jupyter Notebooks](#earthsim-flexible-environmental-simulation-workflows-entirely-within-jupyter-notebooks)
+  - [Jupyter Notebook Driven Development with PYNT (PYthon iNTeractive)](#jupyter-notebook-driven-development-with-pynt-python-interactive)
+  - [Sneaking Data into Containers with the Whole Tale](#sneaking-data-into-containers-with-the-whole-tale)
+  - [Cloudknot: A Python Library to Run your Existing Code on AWS Batch](#cloudknot-a-python-library-to-run-your-existing-code-on-aws-batch)
+  - [Binder 2.0: The Next Generation of Reproducible Scientific Environments with repo2docker and BinderHub](#binder-20-the-next-generation-of-reproducible-scientific-environments-with-repo2docker-and-binderhub)
+  - [PyDasl](#pydasl)
+
+<!-- TOC END -->
+
+
+
 ## Keynote
 
 The Carpentries / software carpentry / [data carpentry](https://datacarpentry.org/)
