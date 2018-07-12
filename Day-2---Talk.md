@@ -120,7 +120,13 @@ website        | https://github.com/ebanner/pynt
 - if it crashes
     - then it explains the crash and tries to explain how to prevent it
       from crashing again.
-- makes it eays to write bad code
+- early lessons
+    - makes it eays to write bad code
+    - it's easy to get tunnel vision
+    - barrier entry to barrier is high.
+- other tools
+    - pycharm
+    - Hydrogen(Atom)
 
 nothing
 
