@@ -224,9 +224,9 @@ website        | [https://bit.ly/scipy-2018-binder](slideshow) <br /> http://myb
 ## PyDasl
 Thing          | Explanation
 ---------------|-------------
-rating         |
+rating         | easy and overview, analytics was tougher to understand. 9 out of 11
 lecture missed | n/a
-website        |
+website        | N/A
 
 - High level abstraction of GPU programming in python.
 - Integration with Spark
