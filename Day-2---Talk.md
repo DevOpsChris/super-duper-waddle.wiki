@@ -75,7 +75,8 @@ website        | https://dtdg.co/statistical-distances
 - guy talks FAST.
 - missed the first two minutes.  They give NO room for breaks.  3-5
   minutes is not enough
-- testing with Ho(null hypot)
+- testing with Ho(null hypot)..... something else.  Lost in sea of info
+- go watch video if you're interested.
 
 ## EarthSim: Flexible Environmental Simulation Workflows Entirely Within Jupyter Notebooks
 
@@ -85,9 +86,11 @@ rating         | fun.
 lecture missed | n/a
 website        | https://earthsim.pyviz.org
 
+- Really cool.
 - Mapping tools
     - uses extensive js.  Get map, nothig big, however points and lines on
-      the maps are drawn on the map and then saved to python and other graphs
+      the maps are drawn on the map and then saved to python and other
+      graphs
     - then excel like tables and sheets are created bade on the points
       drawn and picked on the map.
 
