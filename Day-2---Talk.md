@@ -85,7 +85,11 @@ rating         | fun.
 lecture missed | n/a
 website        | https://earthsim.pyviz.org
 
-
+- Mapping tools
+    - uses extensive js.  Get map, nothig big, however points and lines on
+      the maps are drawn on the map and then saved to python and other graphs
+    - then excel like tables and sheets are created bade on the points
+      drawn and picked on the map.
 
 nothing
 
