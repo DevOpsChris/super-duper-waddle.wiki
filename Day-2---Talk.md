@@ -135,7 +135,21 @@ Thing          | Explanation
 ---------------|-------------
 rating         |
 lecture missed | n/a
-website        |
+website        | http://wholetale.org
+
+- project name Whole Tale
+- many sci experiement are very difficult to reproduce, and get originial
+  results
+  - works to capture and preserve the journmey towards discovery rather
+  than just
+- living publication that can be shared and replayed.
+- tale
+    - data drive
+    - front end
+    - docker container
+- like Binder. http://mybinder.org
+- uses or references to Girder, Data Management System(platform)
+    - shoves the data objects to WholeTail as a db object
 
 nothing
 
