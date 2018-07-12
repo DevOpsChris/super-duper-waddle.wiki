@@ -1,3 +1,14 @@
+<!-- TOC START min:1 max:3 link:true update:true -->
+  - [Physics: A Gateway to Bayesian Deep Learning](#physics-a-gateway-to-bayesian-deep-learning)
+  - [Automated ML (AutoML)](#automated-ml-automl)
+  - [Ray: A distributed System for Parallel Python and AI Applications](#ray-a-distributed-system-for-parallel-python-and-ai-applications)
+  - [Beyond Scraping: How to Use Machine Learning When You're not Sure Where to Start](#beyond-scraping-how-to-use-machine-learning-when-youre-not-sure-where-to-start)
+  - [Apache Arrow: A Cross-language Development Platform for In-memory Data](#apache-arrow-a-cross-language-development-platform-for-in-memory-data)
+
+<!-- TOC END -->
+
+
+
 ## Physics: A Gateway to Bayesian Deep Learning
 
 Thing          | Explanation
