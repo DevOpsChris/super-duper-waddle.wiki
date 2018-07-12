@@ -81,9 +81,11 @@ website        | https://dtdg.co/statistical-distances
 
 Thing          | Explanation
 ---------------|-------------
-rating         |
+rating         | fun.
 lecture missed | n/a
-website        | 
+website        | https://earthsim.pyviz.org
+
+
 
 nothing
 
