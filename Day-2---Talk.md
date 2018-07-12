@@ -133,9 +133,9 @@ website        | https://github.com/ebanner/pynt <br /> https://www.reddit.com/r
 
 Thing          | Explanation
 ---------------|-------------
-rating         |
+rating         | medium. new concepts for storing slices of data in a story.
 lecture missed | n/a
-website        | http://wholetale.org
+website        | http://wholetale.org <br /> https://github.com/whole-tale
 
 - project name Whole Tale
 - many sci experiement are very difficult to reproduce, and get originial
