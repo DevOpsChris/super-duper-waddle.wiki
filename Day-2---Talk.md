@@ -94,6 +94,34 @@ website        | https://earthsim.pyviz.org
     - then excel like tables and sheets are created bade on the points
       drawn and picked on the map.
 
+## Jupyter Notebook Driven Development with PYNT (PYthon iNTeractive)
+
+Thing          | Explanation
+---------------|-------------
+rating         | easy.
+lecture missed | n/a
+website        | https://github.com/ebanner/pynt
+
+- PyNT allows you to identify part of code selected and runs it.
+- emacs
+- gives it jupyter notebook in your text editor
+- it does jupyter notebook management, autogens notebook in the current
+  directory
+- runs all the cells in the terminal
+- code regions
+    - runs portions of the code in emacs , import/function levels
+- if doc functions, it markdowns it in the notebook
+- codelifting
+    - stuff can go wrong: put it in the try/except block but it's hidden
+    - you can raise the exception/code running to see the intermediate
+      data
+    - for loops
+- breakpoints
+- if it crashes
+    - then it explains the crash and tries to explain how to prevent it
+      from crashing again.
+- makes it eays to write bad code
+
 nothing
 
 nothing
