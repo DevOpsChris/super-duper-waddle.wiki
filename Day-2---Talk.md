@@ -172,28 +172,69 @@ website        | https://richford.github.io/scipy2018-cloudknot-talk/#/cover <br
 - **Challenge** reap the benefits of aws and python
 - picloud and pywren good attempts, but failed
 - build cloudknow on aws batch
-- AWS Batch web console can't be automated?????
+- AWS Batch web console can't be automated????? <---- fake news
 - must import deps inside functions
 
 ## Binder 2.0: The Next Generation of Reproducible Scientific Environments with repo2docker and BinderHub
 
 Thing          | Explanation
 ---------------|-------------
-rating         |
+rating         | easy. High level excitement of collaboration possibilties
 lecture missed | n/a
-website        | bit.ly/scipy-2018-binder
+website        | [https://bit.ly/scipy-2018-binder](slideshow) <br /> http://mybinder.org
 
--
+- practical reproducibility: enabling others (and yourself) to reproduce
+  results without difficulty
+- the need: open-source, community driven tools to combine these pieces.
+    - all platforms jupyter, docker, etc... to replay
+- What it is: Built with 100% open source technology. Fork and deploy
+  anywhere
+- What it uses: Modern technology in cloud orchestration (Kubernetes),
+  interactive computing (Jupyter), scientific computing (the
+  open-science ecosystem)
+- Who it’s for: Researchers, educators, data scientists, communicators
+- What it does:
+    - creates reproducible containers from repositories (repo2docker)
+    - generates user sessions that serve these containers (JupyterHub)
+    - provides an interface to create, share, and use these sessions
+      (BinderHub)
+    - demonstrates the above as a free public service/tech demo
+      (mybinder.org)
+- binder from user's perspective: live demo, and video on slideshow
+- Build deterministic containers for data science
+- creates docker image that you can push to repo and downloadable for
+  others
+    - `pip install repo2docker`
+- jupyterhub + kubernetes
+    - deploys notebook (web) servers
+    - scalable interactive computing
+- Binderhub
+    - brings it all together
+    - we can deploy our own jupyterhub and binderhub
+- Large and growing community
+- What's NEXT for Binder?
+    - Sustainability and Federation
+        - share costs across instituions
+        - centralized hub for discoverability
+    - Growing Open Source Connections
+        - don't make people learn a new thing, co-op preexisting workflow
+          in the scientific community
+        - Growing a community of deployers + users
 
-## Cloudknot: A Python Library to Run your Existing Code on AWS Batch
-
+## PyDasl
 Thing          | Explanation
 ---------------|-------------
 rating         |
 lecture missed | n/a
 website        |
 
-nothing
+- High level abstraction of GPU programming in python.
+- Integration with Spark
+- Sits on top of Numpy, Pandas, Nvida nvGraph
+- Built in Analytics (shortest paths, edge nodes, pagerank, community structure within graphs, etc.)
+-
+
+
 
 nothing
 
