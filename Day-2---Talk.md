@@ -129,7 +129,7 @@ website        | https://github.com/ebanner/pynt <br /> https://www.reddit.com/r
     - pycharm
     - Hydrogen(Atom)
 
-## Reproducible Environments for Reproducible Results
+## Sneaking Data into Containers with the Whole Tale
 
 Thing          | Explanation
 ---------------|-------------
@@ -138,6 +138,8 @@ lecture missed | n/a
 website        | http://wholetale.org <br /> https://github.com/whole-tale
 
 - project name Whole Tale
+- collections of Jupyter Notebook journeys preserved when working on data
+  progress.
 - many sci experiement are very difficult to reproduce, and get originial
   results
   - works to capture and preserve the journmey towards discovery rather
@@ -150,6 +152,29 @@ website        | http://wholetale.org <br /> https://github.com/whole-tale
 - like Binder. http://mybinder.org
 - uses or references to Girder, Data Management System(platform)
     - shoves the data objects to WholeTail as a db object
+
+## Cloudknot: A Python Library to Run your Existing Code on AWS Batch
+
+Thing          | Explanation
+---------------|-------------
+rating         |
+lecture missed | n/a
+website        | https://richford.github.io/scipy2018-cloudknot-talk/#/cover <br />
+
+- Cloudknot is slower to run when vs Dask and others.  **However** it
+  takes an afternoon to implement when vs other taking 6 months
+- Favors development time over execution time
+- have a love for python ipython/notebook/console
+- have a love for aws
+    - though it has a learning curve
+    - overhead and provisioning resources
+    - choosing right instance
+- **Challenge** reap the benefits of aws and python
+- picloud and pywren good attempts, but failed
+- build cloudknow on aws batch
+- AWS Batch web console can't be automated?????
+- must import deps inside functions
+
 
 nothing
 
