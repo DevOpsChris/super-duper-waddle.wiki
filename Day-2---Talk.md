@@ -33,7 +33,6 @@ other fields, like SecOps.
 
 ## UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction
 
-
 Thing          | Explanation
 ---------------|-------------
 rating         | over my head in 3 minutes.  Attempting to follow along.
@@ -64,6 +63,27 @@ space.
   items in a feature
 - combine spaces with different metrics
 -
+
+## Detecting Anomalies Using Statistical Distances
+
+Thing          | Explanation
+---------------|-------------
+rating         | **Advanced ML.** Over my head in 30 seconds. Stats grpahs and mathemtic formulas.
+lecture missed | n/a
+website        | https://dtdg.co/statistical-distances
+
+- guy talks FAST.
+- missed the first two minutes.  They give NO room for breaks.  3-5
+  minutes is not enough
+- testing with Ho(null hypot)
+
+## EarthSim: Flexible Environmental Simulation Workflows Entirely Within Jupyter Notebooks
+
+Thing          | Explanation
+---------------|-------------
+rating         |
+lecture missed | n/a
+website        | 
 
 nothing
 
