@@ -157,7 +157,7 @@ website        | http://wholetale.org <br /> https://github.com/whole-tale
 
 Thing          | Explanation
 ---------------|-------------
-rating         |
+rating         | easy, pretty good talk.
 lecture missed | n/a
 website        | https://richford.github.io/scipy2018-cloudknot-talk/#/cover <br />
 
@@ -175,6 +175,23 @@ website        | https://richford.github.io/scipy2018-cloudknot-talk/#/cover <br
 - AWS Batch web console can't be automated?????
 - must import deps inside functions
 
+## Binder 2.0: The Next Generation of Reproducible Scientific Environments with repo2docker and BinderHub
+
+Thing          | Explanation
+---------------|-------------
+rating         |
+lecture missed | n/a
+website        | bit.ly/scipy-2018-binder
+
+-
+
+## Cloudknot: A Python Library to Run your Existing Code on AWS Batch
+
+Thing          | Explanation
+---------------|-------------
+rating         |
+lecture missed | n/a
+website        |
 
 nothing
 
