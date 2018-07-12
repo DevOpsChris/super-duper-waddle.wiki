@@ -100,7 +100,7 @@ Thing          | Explanation
 ---------------|-------------
 rating         | easy.
 lecture missed | n/a
-website        | https://github.com/ebanner/pynt
+website        | https://github.com/ebanner/pynt <br /> https://www.reddit.com/r/emacs/comments/88ocrj/pynt_python_interactive_a_minor_mode_for_getting/
 
 - PyNT allows you to identify part of code selected and runs it.
 - emacs
@@ -134,7 +134,7 @@ Thing          | Explanation
 ---------------|-------------
 rating         |
 lecture missed | n/a
-website        | 
+website        |
 
 nothing
 
